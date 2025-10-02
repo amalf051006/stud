@@ -16,6 +16,10 @@ A full-stack CRUD application to manage students. You can add, view, edit, and d
 ## How to Run
 
 ### Backend
-1. Go to backend folder:
-   cd backend
-...
+1. In terminal
+     Go to stud track folder
+     Give python manage.py runserver
+
+2. In terminal     
+     Go to stud track folder
+     Give cd client and then npm start
